@@ -1,5 +1,5 @@
 ## Worldwide Sales: Video Game Consoles
-This data visualization project is based on a Kaggle dataset. The data here-in provides a visual insight to the sales numbers across the three major console makers worldwide.
+This data visualization project is based on a 2023 Kaggle dataset. The data here-in provides a visual insight to the sales numbers across the three major console makers worldwide. Visual indication shows the market share across the 3 major console leaders. Further insights also show which consoles were at the forefront at different points in time.
 
 
 ### Overview
